@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SCROLL TRACK</string>
+
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_goals">Goals</string>
+    <string name="nav_achievements">Achievements</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="pending_message">This screen is built in Phase %1$d. It will show real data once the tracking and data layers exist.</string>
+
+    <string name="settings_open_diagnostics">Tracking diagnostics</string>
+
+    <string name="accessibility_service_description">SCROLL TRACK measures how far content scrolls on your screen to estimate your scrolling distance. It does not read text, passwords or messages.</string>
+
+    <string name="disclosure_title">Accessibility access</string>
+    <string name="disclosure_body">SCROLL TRACK uses the Android accessibility service to measure how far content scrolls on your screen, so it can estimate your scrolling distance. It records only the size of each scroll and the name of the app. It does not read text, passwords, messages or anything you type. Data stays on your device. You can turn this off at any time in Android settings.</string>
+    <string name="disclosure_continue">Continue to settings</string>
+    <string name="disclosure_cancel">Not now</string>
+
+    <string name="diag_title">Tracking diagnostics</string>
+    <string name="diag_intro">Development tool for Phase 3. Counts are kept in memory only and are cleared when the app process ends. Nothing is saved or sent anywhere.</string>
+    <string name="diag_status_title">Accessibility service</string>
+    <string name="diag_status_connected">Connected and receiving events</string>
+    <string name="diag_status_disconnected">Not connected</string>
+    <string name="diag_restricted_hint">If the toggle in Android settings is greyed out, open the app info screen for SCROLL TRACK, use the three dot menu, and choose Allow restricted settings.</string>
+    <string name="diag_open_accessibility">Enable accessibility access</string>
+
+    <string name="diag_summary_title">Scroll events</string>
+    <string name="diag_events_received">Events received</string>
+    <string name="diag_measured_delta">Measured from reported change</string>
+    <string name="diag_measured_position">Measured from position difference</string>
+    <string name="diag_unmeasured">Could not be measured</string>
+    <string name="diag_no_movement">No movement</string>
+    <string name="diag_excluded_jumps">Excluded jumps</string>
+    <string name="diag_coverage">Measurement coverage</string>
+    <string name="diag_total_distance">Estimated distance</string>
+    <string name="diag_not_available">Not available yet</string>
+
+    <string name="diag_experiment_title">Experiment</string>
+    <string name="diag_experiment_label">Include views not marked important</string>
+    <string name="diag_experiment_hint">Turn this on if an app produces no events. It may increase the number of events received.</string>
+
+    <string name="diag_calibration_title">Screen calibration</string>
+    <string name="diag_calibration_hint">Both bars below should measure exactly 5 cm against a ruler held on the screen. Tell me the lengths you measure.</string>
+    <string name="diag_dpi_x">Reported horizontal density (dpi)</string>
+    <string name="diag_dpi_y">Reported vertical density (dpi)</string>
+    <string name="diag_density_dpi">Display density bucket (dpi)</string>
+
+    <string name="diag_apps_title">Apps seen</string>
+    <string name="diag_apps_empty">No scroll events yet. Enable accessibility access, then scroll in another app.</string>
+    <string name="diag_package_events">Events</string>
+    <string name="diag_package_measured">Measured</string>
+    <string name="diag_package_distance">Estimated distance</string>
+    <string name="diag_reset">Clear counts</string>
+
+    <string name="usage_title">Screen time and app openings today</string>
+    <string name="usage_loading">Loading usage statistics</string>
+    <string name="usage_permission_body">Usage access lets SCROLL TRACK read how long each app is on screen and how many times it is opened. It does not read what you do inside apps. Android asks you to turn it on in a separate settings screen.</string>
+    <string name="usage_grant">Grant usage access</string>
+    <string name="usage_total_time">Total screen time</string>
+    <string name="usage_total_openings">Total app openings</string>
+    <string name="usage_apps_title">Apps by time on screen</string>
+    <string name="usage_app_value">%1$s, %2$d openings</string>
+    <string name="usage_empty">No app usage recorded yet today.</string>
+    <string name="usage_hint">Home screen, system screens and the search box are not counted. Compare the total with Digital Wellbeing to check it.</string>
+    <string name="usage_refresh">Refresh</string>
+
+    <string name="history_title">Stored history, last 7 days</string>
+    <string name="history_intro">Saved on this phone and kept after the app restarts. Days that were never measured say so.</string>
+    <string name="history_not_measured">Not measured</string>
+    <string name="history_row_value">%1$s, %2$d openings, %3$s</string>
+    <string name="history_sync">Sync usage now</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_clear_title">Clear all stored history?</string>
+    <string name="history_clear_body">This permanently deletes the saved scroll distance and usage records on this phone. This action cannot be undone.</string>
+    <string name="history_clear_confirm">Delete everything</string>
+</resources>
